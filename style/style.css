@@ -1,0 +1,14 @@
+body {
+    background-color: #FFF3E0;
+}
+
+h1 {
+    text-align: center;
+    color: green;
+}
+
+p {
+    color: navy;
+    text-indent: 30px;
+    font-size: 18px;
+}
